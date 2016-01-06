@@ -1,6 +1,6 @@
 This is the pinout for the FlipFlop Switch Module P/N:100.00002.01.0
 
-[[images/FlipFlopSwitchBottom.JPG]]
+[[images/FlipFlopSwitchBottom.png]]
 
 
 
@@ -13,7 +13,7 @@ This is the pinout for the FlipFlop Switch Module P/N:100.00002.01.0
 
 
 
-[[images/FlipFlopSwitchTop.JPG]]
+[[images/FlipFlopSwitchTop.png]]
 
 
 
