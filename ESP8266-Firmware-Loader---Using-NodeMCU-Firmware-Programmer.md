@@ -16,6 +16,9 @@ WiFi Configs: blank.bin
 **Now we can flash the .bin files to the module.**
 
 1. In the Programmer select the COM port.
+
+[[images/NodeMCU_OperationTab.png]]
+
 2. Under the CONFIG tab, add each files and the corresponding address.
 There will be a total of 4 files.
 
@@ -29,6 +32,8 @@ Note: remove if present, the INTERNAL://NODEMCU
 | blank.bin                     | 0x7E000                          |
 
 Make sure the checkbox is selected for each files.
+
+[[images/NodeMCU_ConfigTab.png]]
 
 When ready just go back to the Operation tab and click Flash...
 
