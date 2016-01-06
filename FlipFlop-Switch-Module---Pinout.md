@@ -1,6 +1,6 @@
 This is the pinout for the FlipFlop Switch Module P/N:100.00002.01.0
 
-[[images/NodeMCU_OperationTab.png]]
+[[images/FlipFlopSwitchBottom.JPG]]
 
 
 
@@ -13,7 +13,7 @@ This is the pinout for the FlipFlop Switch Module P/N:100.00002.01.0
 
 
 
-[[images/NodeMCU_ConfigTab.png]]
+[[images/FlipFlopSwitchTop.JPG]]
 
 
 
